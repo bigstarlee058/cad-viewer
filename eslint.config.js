@@ -5,6 +5,9 @@ import tsLint from 'typescript-eslint'
 import vueLint from 'eslint-plugin-vue'
 import eslintConfigPrettier from 'eslint-config-prettier'
 import pluginSimpleImportSort from 'eslint-plugin-simple-import-sort'
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 export default [
   {
@@ -85,4 +88,4 @@ export default [
       }
     }
   }
-]
+];
